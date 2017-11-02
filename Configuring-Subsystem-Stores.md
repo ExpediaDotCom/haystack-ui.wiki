@@ -16,7 +16,7 @@ This is a bridge connector for zipkin store. If you have an existing zipkin clus
 stores: {
         traces: {
             storeName: 'zipkin',
-            zipkinUrl: 'http://blackbox.prod-p.expedia.com/api/v1'
+            zipkinUrl: 'http://zipkin.example/api/v1'
         }
 ```
 
