@@ -3,6 +3,8 @@ Haystack UI can be configured to use one or more stores, each providing user int
 Below is the list of subsystems and corresponding store options for them. Please note that only one store option can be enabled for a subsystem at a time. Also, traces subsystem is mandatory, all other subsystems are optional.
 
 
+
+
 ## Traces
 ### haystack store 
 For searching and getting traces from haystack cluster use haystack store. It connects with haystack-trace-reader service over GRPC for fetching traces.
@@ -21,6 +23,9 @@ stores: {
 ### stub store
 Stub for trends search and get endpoints.
 
+
+
+
 ## Trends
 ### haystack store
 For searching and getting traces from haystack cluster use haystack store. It connects with metrictank over REST for fetching trends.
@@ -28,8 +33,14 @@ For searching and getting traces from haystack cluster use haystack store. It co
 ### stub store
 Stub for trends search and get endpoints.
 
+
+
+
 ## Dependencies 
 coming soon.
+
+
+
 
 # Example
 Sample config pointing to stub for traces and trends 
