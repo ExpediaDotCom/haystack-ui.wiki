@@ -6,10 +6,10 @@ Below is the list of subsystems and corresponding store options for them. Please
 
 
 ## Traces
-### haystack store 
+#### haystack store 
 For searching and getting traces from haystack cluster use haystack store. It connects with haystack-trace-reader service over GRPC for fetching traces.
 
-### zipkin store 
+#### zipkin store 
 This is a bridge connector for zipkin store. If you have an existing zipkin cluster you can use haystack UI as a drop-in replacement for zipkin's UI. Here is a sample store config -
 
 ```
@@ -20,17 +20,17 @@ stores: {
         }
 ```
 
-### stub store
+#### stub store
 Stub for trends search and get endpoints.
 
 
 
 
 ## Trends
-### haystack store
+#### haystack store
 For searching and getting traces from haystack cluster use haystack store. It connects with metrictank over REST for fetching trends.
 
-### stub store
+#### stub store
 Stub for trends search and get endpoints.
 
 
