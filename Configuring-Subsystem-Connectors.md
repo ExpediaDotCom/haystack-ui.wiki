@@ -8,7 +8,7 @@ There is a bridge connector for Zipkin traces. If you have an existing zipkin cl
 ```
 connectors: {
         traces: {
-            storeName: 'zipkin',
+            connectorName: 'zipkin',
             zipkinUrl: 'http://zipkin.example/api/v2'
         }
 ```
